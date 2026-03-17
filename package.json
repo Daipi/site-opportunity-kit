@@ -1,0 +1,9 @@
+{
+  "name": "site-opportunity-kit",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "init:opportunity": "node ./scripts/init-opportunity.mjs"
+  }
+}
