@@ -1,69 +1,69 @@
-# Opportunity Scorecard
+# 机会评分卡
 
-Score each dimension from `0` to `3`. Use evidence, not vibes.
+每个维度按 `0` 到 `3` 分打分。基于证据，不靠感觉。
 
-## Rubric
+## 评分标准
 
-- `0`: weak, missing, or contradicted by evidence
-- `1`: some signal, but still fuzzy
-- `2`: clear and usable
-- `3`: unusually strong
+- `0`：很弱、缺失，或被证据否定
+- `1`：有一点信号，但仍然模糊
+- `2`：比较清晰，可以利用
+- `3`：非常强
 
-## Dimensions
+## 评分维度
 
-1. User pain clarity
-   - Can you state the user, trigger, and pain in one sentence?
-   - Score:
-   - Notes:
+1. 用户痛点清晰度
+   - 能否用一句话讲清楚用户、触发场景和痛点？
+   - 分数：
+   - 说明：
 
-2. Demand signal in communities
-   - Are people already talking about this on Reddit, X, Discord, Steam, or similar?
-   - Score:
-   - Notes:
+2. 社区需求信号
+   - Reddit、X、Discord、Steam 之类的平台上，是否已经有人在讨论这个问题？
+   - 分数：
+   - 说明：
 
-3. Search capture potential
-   - Does the term have a search shape you can realistically capture?
-   - Score:
-   - Notes:
+3. 搜索承接潜力
+   - 这个词是否有一个你能实际承接的搜索结构？
+   - 分数：
+   - 说明：
 
-4. SERP weakness
-   - Are the current results stale, off-intent, thin, or weak-domain enough to beat?
-   - Score:
-   - Notes:
+4. SERP 薄弱度
+   - 当前结果是否足够陈旧、偏意图、内容薄，或域名弱到可以打？
+   - 分数：
+   - 说明：
 
-5. Monetization potential
-   - Can this traffic support ads, affiliate, lead gen, a tool, or a direct offer?
-   - Score:
-   - Notes:
+5. 变现潜力
+   - 这类流量能否支撑广告、联盟、线索、工具订阅或直接付费？
+   - 分数：
+   - 说明：
 
-6. Distribution wedge
-   - Is there a clear way to reach the first users outside raw Google rankings?
-   - Score:
-   - Notes:
+6. 分发楔子
+   - 除了 Google 排名之外，是否有明确办法触达第一批用户？
+   - 分数：
+   - 说明：
 
-7. Build speed and maintenance
-   - Can you ship a useful v1 fast, and keep it updated cheaply?
-   - Score:
-   - Notes:
+7. 构建速度与维护成本
+   - 能否快速上线一个有用的 v1，并以低成本持续维护？
+   - 分数：
+   - 说明：
 
-8. Risk and compliance
-   - Higher score means lower legal, platform, or copyright risk.
-   - Score:
-   - Notes:
+8. 风险与合规
+   - 分数越高，表示法律、平台或版权风险越低。
+   - 分数：
+   - 说明：
 
-## Total
+## 总分
 
-- Total score / 24:
-- Confidence: `Low / Medium / High`
+- 总分 / 24：
+- 置信度：`低 / 中 / 高`
 
-## Decision Rule
+## 决策规则
 
-- `Go`: no hard-stop and score `>= 18`
-- `Watch`: no hard-stop and score `13-17`
-- `Kill`: any hard-stop or score `<= 12`
+- `Go`：没有硬性否决项，且总分 `>= 18`
+- `Watch`：没有硬性否决项，且总分 `13-17`
+- `Kill`：出现任一硬性否决项，或总分 `<= 12`
 
-## Why This Score Might Be Wrong
+## 为什么这个分数可能有偏差
 
-- Missing data:
-- Possible false positives:
-- What to verify next:
+- 缺失数据：
+- 可能的误判：
+- 下一步要验证：

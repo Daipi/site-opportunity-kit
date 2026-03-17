@@ -1,65 +1,65 @@
-# Launch Plan
+# 上线计划
 
-- Date: __DATE__
-- Slug: __SLUG__
-- Working name: __NAME__
+- 日期：__DATE__
+- Slug：__SLUG__
+- 暂定名称：__NAME__
 
-## Site Thesis
+## 站点假设
 
-- Core query or need:
-- Site angle:
-- Why this angle is different:
-- Domain direction:
-- Brand guardrails:
+- 核心查询或需求：
+- 站点切入角度：
+- 为什么这个角度不同：
+- 域名方向：
+- 品牌边界：
 
-## First 10 Pages
+## 前 10 个页面
 
-| Priority | Page type | Target query | Intent | Proof needed | Status |
+| 优先级 | 页面类型 | 目标词 | 意图 | 需要的证明 | 状态 |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Homepage |  |  |  |  |
-| 2 | Money page |  |  |  |  |
-| 3 | Money page |  |  |  |  |
-| 4 | Comparison |  |  |  |  |
-| 5 | Comparison |  |  |  |  |
-| 6 | Comparison |  |  |  |  |
-| 7 | Explainer |  |  |  |  |
-| 8 | Explainer |  |  |  |  |
-| 9 | Long-tail list |  |  |  |  |
-| 10 | Long-tail list |  |  |  |  |
+| 1 | 首页 |  |  |  |  |
+| 2 | 变现页 |  |  |  |  |
+| 3 | 变现页 |  |  |  |  |
+| 4 | 对比页 |  |  |  |  |
+| 5 | 对比页 |  |  |  |  |
+| 6 | 对比页 |  |  |  |  |
+| 7 | 解释页 |  |  |  |  |
+| 8 | 解释页 |  |  |  |  |
+| 9 | 长尾列表页 |  |  |  |  |
+| 10 | 长尾列表页 |  |  |  |  |
 
-## Internal Linking
+## 内链结构
 
-- Homepage -> all priority pages
-- Comparison pages -> money pages
-- Explainers -> comparison pages and homepage
-- Long-tail pages -> relevant comparison or money pages
+- 首页 -> 所有优先页面
+- 对比页 -> 变现页
+- 解释页 -> 对比页和首页
+- 长尾页 -> 对应的对比页或变现页
 
-## Build Scope For V1
+## V1 范围
 
-- Must ship:
-- Nice to have:
-- Do not ship yet: CMS, database, auth, automation, paid tooling
+- 必须上线：
+- 有更好，但不是现在：
+- 先不要上：CMS、数据库、登录鉴权、自动化、付费工具
 
-## Launch Checklist
+## 上线检查清单
 
-- final copy edited
-- legal pages reviewed
-- metadata and schema reviewed
-- internal links checked
-- sitemap and robots reviewed
-- analytics and search console connected
-- release verification passed
-- live verification passed
+- 最终文案已校对
+- 法务页面已审查
+- metadata 和 schema 已检查
+- 内链已检查
+- sitemap 和 robots 已检查
+- analytics 和 search console 已接入
+- 发布前验证通过
+- 线上验证通过
 
-## Review Cadence
+## 复盘节奏
 
-- Day 2:
-- Day 7:
-- Day 30:
+- Day 2：
+- Day 7：
+- Day 30：
 
-## Stop Conditions
+## 停止条件
 
-- No indexation after:
-- No impressions after:
-- Content quality issue:
-- Compliance blocker:
+- 多久还没收录：
+- 多久还没曝光：
+- 内容质量问题：
+- 合规阻塞：

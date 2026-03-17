@@ -10,13 +10,14 @@ Use this skill when a user wants to judge whether a new term, new demand, or ear
 ## Quick Start
 
 1. Run `node /absolute/path/to/scripts/init-opportunity.mjs <slug> ["Display Name"]` from the target project directory.
-2. Fill `00-gateway.md` first. If the user, scenario, monetization path, or problem is unclear, stop.
-3. Fill `01-scorecard.md` with evidence from communities, search behavior, and current SERPs.
-4. Apply the rule from [references/workflow.md](references/workflow.md):
+2. Deliver all user-facing markdown outputs in Simplified Chinese unless the user explicitly asks for another language.
+3. Fill `00-gateway.md` first. If the user, scenario, monetization path, or problem is unclear, stop.
+4. Fill `01-scorecard.md` with evidence from communities, search behavior, and current SERPs.
+5. Apply the rule from [references/workflow.md](references/workflow.md):
    - `Go`: no hard-stop and score `>= 18`
    - `Watch`: no hard-stop and score `13-17`
    - `Kill`: any hard-stop or score `<= 12`
-5. Only after `Go`, complete `02-product-one-pager.md` and `03-launch-plan.md`.
+6. Only after `Go`, complete `02-product-one-pager.md` and `03-launch-plan.md`.
 
 ## When To Read More
 

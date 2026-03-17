@@ -1,33 +1,33 @@
-# Opportunity Gateway
+# 机会网关
 
-- Date: __DATE__
+- 日期：__DATE__
 - Slug: __SLUG__
-- Working name: __NAME__
-- Signal source:
-- Source links:
-- Raw notes:
+- 暂定名称：__NAME__
+- 信号来源：
+- 来源链接：
+- 原始笔记：
 
-## Mandatory Sentence
+## 必填句
 
-[Who] in [what scenario] will pay [how much, or what monetizable proxy] to solve [what problem].
+[什么人] 在 [什么场景] 下，会支付 [多少钱，或带来什么可变现代理] 来解决 [什么问题]。
 
-## Hard-Stop Questions
+## 一票否决问题
 
-- Can I name a real user with repeat pain? `Yes / No`
-- Is the pain urgent, frequent, expensive, or status-relevant? `Yes / No`
-- Can I explain how money enters the system in under 30 seconds? `Yes / No`
-- Can a 10-page MVP capture or explain the demand? `Yes / No`
-- Is compliance and copyright risk acceptable? `Yes / No`
-- Can I ship version one in 3 days with the current stack? `Yes / No`
+- 我能否明确说出一个有重复痛点的真实用户？`是 / 否`
+- 这个痛点是否足够紧急、频繁、昂贵，或与身份表达强相关？`是 / 否`
+- 我能否在 30 秒内讲清楚钱是怎么进来的？`是 / 否`
+- 一个 10 页的 MVP 能否承接或解释这类需求？`是 / 否`
+- 合规和版权风险是否可接受？`是 / 否`
+- 我能否用当前技术栈在 3 天内做出 v1？`是 / 否`
 
-## First-Pass Decision
+## 初步结论
 
-- Decision: `Go / Watch / Kill`
-- Why now:
-- Why this can rank:
-- Why this can monetize:
-- Fastest proof step in the next 48 hours:
+- 决策：`Go / Watch / Kill`
+- 为什么是现在：
+- 为什么有机会排名：
+- 为什么能变现：
+- 接下来 48 小时最快的验证动作：
 
-## Kill Notes
+## Kill 说明
 
-If any hard-stop answer is `No`, default to `Kill` or `Watch` until new evidence appears.
+如果任何一个硬性问题回答为 `否`，默认结论应为 `Kill` 或 `Watch`，直到出现新的证据。

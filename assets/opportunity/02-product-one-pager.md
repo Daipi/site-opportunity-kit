@@ -1,44 +1,44 @@
-# Product One-Pager
+# 产品一页纸
 
-- Date: __DATE__
-- Slug: __SLUG__
-- Working name: __NAME__
+- 日期：__DATE__
+- Slug：__SLUG__
+- 暂定名称：__NAME__
 
-## Snapshot
+## 快照
 
-- One-line pitch:
-- What problem does this solve?
-- Who is the user?
-- Why do they need it now?
-- What person, in what scenario, will pay how much to solve what problem?
+- 一句话介绍：
+- 解决什么问题？
+- 用户是谁？
+- 为什么他们现在就需要？
+- 什么人在什么场景下，愿意付多少钱来解决什么问题？
 
-## Evidence
+## 证据
 
-- How do users talk about the problem?
-- What do users praise, complain about, or compare against?
-- How are they solving it today?
-- What are the obvious alternatives?
-- How will users discover this site?
-- What search terms prove intent?
+- 用户是怎么描述这个问题的？
+- 用户在夸什么、抱怨什么、拿什么做对比？
+- 他们现在是怎么解决的？
+- 明显的替代方案是什么？
+- 用户会通过什么路径发现这个站？
+- 哪些搜索词最能证明意图？
 
-## Business
+## 商业模式
 
-- Monetization model:
-- Revenue assumption:
-- What could this earn if the thesis is right?
-- Different ways to build it:
-- What is hard or not obvious?
-- Why can this beat existing competitors?
+- 变现模式：
+- 收入假设：
+- 如果判断正确，理论上能赚多少？
+- 可以有哪些不同做法？
+- 难点或不明显的地方是什么？
+- 为什么它能打过现有竞品？
 
-## Founder Fit
+## 创始人匹配度
 
-- Why am I the right person to build this?
-- Can I build it with the current stack?
-- Can I stay with it for 90 days?
-- What did I learn from similar products or sites?
+- 为什么我适合做这个？
+- 我能否用当前技术栈做出来？
+- 我能否持续做 90 天？
+- 我从类似产品或网站里学到了什么？
 
-## Call
+## 最终动作
 
-- Build / Watch / Kill:
-- Main reason:
-- Next irreversible step:
+- 决策：`Build / Watch / Kill`
+- 主要原因：
+- 下一个不可逆动作：
